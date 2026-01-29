@@ -7,9 +7,9 @@ int main() {
     cin >> num;
     
     if (num % 2 == 0) {
-        cout << num << " is an even number." << endl;
+        cout << num << " the number is even." << endl;
     } else {
-        cout << num << " is an odd number." << endl;
+        cout << num << " the number is odd." << endl;
     }
     
     return 0;
